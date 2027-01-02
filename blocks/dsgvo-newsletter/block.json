@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wm/dsgvo-newsletter",
+  "version": "1.2.7",
+  "title": "DSGVO Newsletter-Formular",
+  "category": "widgets",
+  "icon": "email-alt",
+  "description": "Double-Opt-In Newsletter-Anmeldeformular mit Einwilligungs-Checkbox und lokalem Proof-of-Work.",
+  "keywords": [
+    "newsletter",
+    "dsgvo",
+    "gdpr",
+    "doi",
+    "double-opt-in"
+  ],
+  "textdomain": "wm-dsgvo-newsletter-suite",
+  "editorScript": "wm-newsletter-blocks-editor",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Newsletter abonnieren"
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "list_id": {
+      "type": "string",
+      "default": ""
+    },
+    "legal_basis": {
+      "type": "string",
+      "default": "art_6_1_a"
+    },
+    "button_text": {
+      "type": "string",
+      "default": "Anmelden"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ]
+  }
+}
